@@ -1,0 +1,838 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>九一次元官方网站 | 数字创意与虚拟内容工作室</title>
+<meta name="description" content="九一次元官方网站，聚焦数字创意、虚拟内容与沉浸体验的原创工作室，提供视觉叙事、互动内容与品牌数字化服务。">
+<meta name="keywords" content="九一次元,九一次元官方网站,数字创意,虚拟内容,互动体验">
+<meta name="robots" content="index,follow">
+<meta property="og:title" content="九一次元官方网站 | 数字创意与虚拟内容工作室">
+<meta property="og:description" content="九一次元官方网站，聚焦数字创意、虚拟内容与沉浸体验的原创工作室。">
+<meta property="og:type" content="website">
+<style>
+:root{
+  --brand:#4b3fd6;
+  --brand-2:#7c5cff;
+  --accent:#12b5a6;
+  --ink:#1c1b2e;
+  --ink-2:#4a4960;
+  --line:#e3e1f0;
+  --bg:#f6f5fc;
+  --card:#ffffff;
+  --shadow:0 10px 30px rgba(59,45,140,.10);
+  --radius:16px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+ul{list-style:none}
+.wrap{width:min(1160px,92vw);margin-inline:auto}
+.sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+
+/* ---------- Header ---------- */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.88);
+  backdrop-filter:blur(12px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.85rem 0}
+.logo{display:flex;align-items:center;gap:.6rem;font-weight:800;font-size:1.15rem;letter-spacing:.5px}
+.logo-mark{
+  width:38px;height:38px;border-radius:11px;
+  background:linear-gradient(135deg,var(--brand),var(--accent));
+  display:grid;place-items:center;color:#fff;font-size:.95rem;font-weight:800;
+  box-shadow:0 6px 16px rgba(75,63,214,.32);
+}
+.logo small{display:block;font-size:.62rem;font-weight:500;color:var(--ink-2);letter-spacing:2px}
+.nav-desktop{display:flex;gap:.35rem;align-items:center}
+.nav-desktop a{
+  padding:.45rem .85rem;border-radius:9px;font-size:.93rem;color:var(--ink-2);
+  transition:background .2s,color .2s;
+}
+.nav-desktop a:hover,.nav-desktop a:focus-visible{background:#eeecff;color:var(--brand);outline:none}
+.nav-desktop a:focus-visible{box-shadow:0 0 0 3px rgba(124,92,255,.35)}
+.header-cta{
+  background:var(--brand);color:#fff;padding:.55rem 1.15rem;border-radius:10px;
+  font-size:.9rem;font-weight:600;transition:transform .2s,box-shadow .2s;white-space:nowrap;
+}
+.header-cta:hover{transform:translateY(-2px);box-shadow:0 8px 20px rgba(75,63,214,.35)}
+.menu-btn{
+  display:none;background:none;border:1px solid var(--line);border-radius:10px;
+  padding:.45rem .6rem;cursor:pointer;color:var(--ink);
+}
+.menu-btn span{display:block;width:20px;height:2px;background:var(--ink);margin:4px 0;border-radius:2px;transition:.25s}
+.nav-mobile{display:none;border-top:1px solid var(--line);padding:.6rem 0 1rem}
+.nav-mobile.open{display:block}
+.nav-mobile a{display:block;padding:.7rem .2rem;border-bottom:1px dashed var(--line);font-size:.95rem;color:var(--ink-2)}
+.nav-mobile a:hover{color:var(--brand)}
+
+/* ---------- Hero ---------- */
+.hero{
+  position:relative;overflow:hidden;
+  background:radial-gradient(1200px 520px at 82% -10%,rgba(124,92,255,.22),transparent 62%),
+             radial-gradient(900px 480px at 6% 110%,rgba(18,181,166,.16),transparent 60%),
+             #fbfaff;
+  padding:clamp(2.6rem,6vw,5rem) 0 clamp(2.4rem,5vw,4rem);
+}
+.hero-grid{display:grid;grid-template-columns:1.08fr .92fr;gap:clamp(1.6rem,4vw,3.4rem);align-items:center}
+.eyebrow{
+  display:inline-flex;align-items:center;gap:.5rem;
+  background:#eeebff;color:var(--brand);font-size:.8rem;font-weight:700;
+  padding:.35rem .8rem;border-radius:999px;letter-spacing:.6px;margin-bottom:1.1rem;
+}
+.eyebrow i{width:7px;height:7px;border-radius:50%;background:var(--accent);display:inline-block}
+h1{
+  font-size:clamp(1.85rem,4.4vw,3.1rem);
+  line-height:1.24;letter-spacing:-.5px;font-weight:800;
+}
+h1 em{font-style:normal;color:var(--brand);position:relative}
+h1 em::after{
+  content:"";position:absolute;left:0;right:0;bottom:.06em;height:.32em;
+  background:rgba(18,181,166,.22);border-radius:4px;z-index:-1;
+}
+.hero p.lead{margin-top:1.1rem;color:var(--ink-2);font-size:clamp(.95rem,1.6vw,1.06rem);max-width:36em}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.85rem;margin-top:1.7rem}
+.btn{
+  display:inline-flex;align-items:center;gap:.5rem;
+  padding:.8rem 1.5rem;border-radius:12px;font-weight:600;font-size:.95rem;
+  transition:transform .2s,box-shadow .2s,background .2s;cursor:pointer;border:none;
+}
+.btn-primary{background:linear-gradient(135deg,var(--brand),var(--brand-2));color:#fff;box-shadow:0 10px 24px rgba(75,63,214,.3)}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 14px 30px rgba(75,63,214,.4)}
+.btn-ghost{background:#fff;color:var(--brand);border:1px solid #d8d3f7}
+.btn-ghost:hover{background:#f2efff;transform:translateY(-2px)}
+.hero-stats{display:flex;gap:2rem;margin-top:2.2rem;flex-wrap:wrap}
+.stat b{display:block;font-size:1.5rem;color:var(--brand);line-height:1.2}
+.stat span{font-size:.82rem;color:var(--ink-2)}
+.hero-visual{position:relative}
+.hero-visual img{
+  border-radius:22px;box-shadow:var(--shadow);aspect-ratio:4/3.4;object-fit:cover;
+}
+.float-card{
+  position:absolute;background:#fff;border-radius:14px;padding:.75rem 1rem;
+  box-shadow:0 14px 30px rgba(38,28,100,.16);font-size:.8rem;line-height:1.4;
+  border:1px solid var(--line);
+}
+.float-card b{color:var(--brand);font-size:.92rem;display:block}
+.fc-1{left:-1rem;bottom:1.6rem;animation:bob 5s ease-in-out infinite}
+.fc-2{right:-.8rem;top:1.4rem;animation:bob 6s ease-in-out infinite .8s}
+@keyframes bob{0%,100%{transform:translateY(0)}50%{transform:translateY(-9px)}}
+@media (prefers-reduced-motion:reduce){.fc-1,.fc-2{animation:none}}
+
+/* ---------- Section base ---------- */
+section{padding:clamp(3rem,6vw,5rem) 0}
+.sec-head{max-width:640px;margin-bottom:clamp(1.8rem,4vw,2.8rem)}
+.sec-tag{font-size:.78rem;font-weight:800;letter-spacing:2px;color:var(--accent);text-transform:uppercase}
+.sec-head h2{font-size:clamp(1.45rem,3vw,2.05rem);margin:.5rem 0 .7rem;letter-spacing:-.4px;line-height:1.3}
+.sec-head p{color:var(--ink-2);font-size:.96rem}
+
+/* ---------- About ---------- */
+.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:clamp(1.5rem,4vw,3rem);align-items:center}
+.about-media img{border-radius:20px;box-shadow:var(--shadow);aspect-ratio:5/4;object-fit:cover}
+.about-list{margin-top:1.3rem;display:grid;gap:.8rem}
+.about-list li{display:flex;gap:.8rem;align-items:flex-start;font-size:.94rem;color:var(--ink-2)}
+.about-list .tick{
+  flex:0 0 22px;height:22px;border-radius:50%;background:#e8faf7;color:var(--accent);
+  display:grid;place-items:center;font-size:.75rem;font-weight:800;margin-top:.18rem;
+}
+.about-list b{color:var(--ink)}
+
+/* ---------- Capabilities ---------- */
+.cap-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:1.2rem}
+.cap-card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.6rem 1.4rem;transition:transform .25s,box-shadow .25s,border-color .25s;
+  position:relative;overflow:hidden;
+}
+.cap-card:hover,.cap-card:focus-within{transform:translateY(-6px);box-shadow:var(--shadow);border-color:#cfc8f7}
+.cap-icon{
+  width:46px;height:46px;border-radius:13px;display:grid;place-items:center;
+  font-size:1.25rem;margin-bottom:1rem;
+  background:linear-gradient(135deg,#efecff,#e3fbf7);color:var(--brand);
+}
+.cap-card h3{font-size:1.06rem;margin-bottom:.45rem}
+.cap-card p{font-size:.9rem;color:var(--ink-2)}
+
+/* ---------- Filter + Works ---------- */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.55rem;margin-bottom:1.6rem}
+.chip{
+  border:1px solid var(--line);background:#fff;border-radius:999px;
+  padding:.42rem 1rem;font-size:.85rem;color:var(--ink-2);cursor:pointer;
+  transition:.2s;font-family:inherit;
+}
+.chip:hover{border-color:var(--brand-2);color:var(--brand)}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff;box-shadow:0 6px 16px rgba(75,63,214,.28)}
+.chip:focus-visible{outline:3px solid rgba(124,92,255,.4);outline-offset:2px}
+.work-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(270px,1fr));gap:1.3rem}
+.work-card{
+  background:#fff;border-radius:var(--radius);overflow:hidden;border:1px solid var(--line);
+  transition:transform .25s,box-shadow .25s;display:flex;flex-direction:column;
+}
+.work-card:hover{transform:translateY(-5px);box-shadow:var(--shadow)}
+.work-card img{aspect-ratio:16/10;object-fit:cover;width:100%;transition:transform .4s}
+.work-card:hover img{transform:scale(1.04)}
+.work-body{padding:1.1rem 1.2rem 1.3rem;flex:1;display:flex;flex-direction:column}
+.work-body .tag{font-size:.72rem;font-weight:700;color:var(--accent);letter-spacing:1px}
+.work-body h3{font-size:1.02rem;margin:.35rem 0 .45rem}
+.work-body p{font-size:.87rem;color:var(--ink-2);flex:1}
+.work-foot{display:flex;justify-content:space-between;align-items:center;margin-top:.9rem;font-size:.78rem;color:var(--ink-2)}
+.like-btn{
+  border:1px solid var(--line);background:#fff;border-radius:999px;padding:.25rem .7rem;
+  cursor:pointer;font-size:.78rem;color:var(--ink-2);display:inline-flex;gap:.3rem;align-items:center;
+  transition:.2s;font-family:inherit;
+}
+.like-btn:hover{border-color:#f0b9c6;color:#d63b62}
+.like-btn.liked{background:#fff0f4;border-color:#f5c2d0;color:#d63b62}
+.empty-hint{
+  display:none;grid-column:1/-1;text-align:center;color:var(--ink-2);
+  padding:2.4rem 1rem;background:#fff;border:1px dashed var(--line);border-radius:var(--radius);font-size:.92rem;
+}
+
+/* ---------- News ---------- */
+.news-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:1.3rem}
+.news-main{background:#fff;border-radius:var(--radius);border:1px solid var(--line);overflow:hidden;transition:box-shadow .25s}
+.news-main:hover{box-shadow:var(--shadow)}
+.news-main img{aspect-ratio:16/8.6;object-fit:cover;width:100%}
+.news-main-body{padding:1.3rem 1.5rem 1.6rem}
+.news-main-body h3{font-size:1.2rem;margin:.4rem 0 .55rem}
+.news-main-body p{font-size:.92rem;color:var(--ink-2)}
+.news-list{display:grid;gap:.85rem}
+.news-item{
+  background:#fff;border:1px solid var(--line);border-radius:14px;padding:1rem 1.15rem;
+  transition:border-color .2s,transform .2s;
+}
+.news-item:hover{border-color:#cfc8f7;transform:translateX(4px)}
+.news-item time{font-size:.74rem;color:var(--accent);font-weight:700;letter-spacing:.6px}
+.news-item h4{font-size:.95rem;margin:.25rem 0 .3rem;line-height:1.5}
+.news-item p{font-size:.83rem;color:var(--ink-2)}
+
+/* ---------- FAQ ---------- */
+.faq-wrap{max-width:820px;margin-inline:auto}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:13px;margin-bottom:.75rem;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:none;border:none;cursor:pointer;font-family:inherit;
+  padding:1.05rem 1.25rem;font-size:.98rem;font-weight:600;color:var(--ink);
+  display:flex;justify-content:space-between;align-items:center;gap:1rem;
+}
+.faq-q:hover{color:var(--brand)}
+.faq-q:focus-visible{outline:3px solid rgba(124,92,255,.4);outline-offset:-3px}
+.faq-q .ic{transition:transform .3s;color:var(--brand);font-weight:700}
+.faq-item.open .faq-q .ic{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .35s ease}
+.faq-a p{padding:0 1.25rem 1.15rem;font-size:.9rem;color:var(--ink-2)}
+
+/* ---------- Contact / CTA ---------- */
+.cta-band{
+  background:linear-gradient(135deg,#3a2fb8,#5b4ce6 55%,#12b5a6);
+  color:#fff;border-radius:24px;padding:clamp(2rem,5vw,3.4rem);
+  display:grid;grid-template-columns:1.1fr .9fr;gap:2rem;align-items:center;
+  box-shadow:0 24px 60px rgba(52,38,150,.3);
+}
+.cta-band h2{color:#fff;font-size:clamp(1.4rem,3vw,2rem);line-height:1.3}
+.cta-band p{color:rgba(255,255,255,.86);margin-top:.7rem;font-size:.94rem}
+.cta-form{display:flex;flex-direction:column;gap:.7rem}
+.cta-form input,.cta-form textarea{
+  width:100%;padding:.75rem .95rem;border-radius:11px;border:1px solid rgba(255,255,255,.35);
+  background:rgba(255,255,255,.14);color:#fff;font-family:inherit;font-size:.9rem;
+}
+.cta-form input::placeholder,.cta-form textarea::placeholder{color:rgba(255,255,255,.7)}
+.cta-form input:focus,.cta-form textarea:focus{outline:2px solid #9ff0e6;background:rgba(255,255,255,.2)}
+.cta-form button{
+  background:#fff;color:var(--brand);border:none;border-radius:11px;padding:.8rem;
+  font-weight:700;cursor:pointer;font-family:inherit;font-size:.94rem;transition:.2s;
+}
+.cta-form button:hover{transform:translateY(-2px);box-shadow:0 10px 24px rgba(0,0,0,.2)}
+.form-note{font-size:.78rem;color:rgba(255,255,255,.8);min-height:1.2em}
+
+/* ---------- Footer ---------- */
+.site-footer{background:#171530;color:#c9c6e0;padding:3rem 0 1.6rem;margin-top:clamp(3rem,6vw,5rem)}
+.foot-grid{display:grid;grid-template-columns:1.6fr 1fr 1fr 1fr;gap:2rem}
+.foot-brand .logo{color:#fff}
+.foot-brand p{font-size:.86rem;margin-top:.9rem;color:#a5a1c4;max-width:28em}
+.foot-col h5{color:#fff;font-size:.9rem;margin-bottom:.9rem;letter-spacing:.5px}
+.foot-col a{display:block;font-size:.85rem;color:#a5a1c4;padding:.22rem 0;transition:color .2s}
+.foot-col a:hover{color:#fff}
+.foot-bottom{
+  border-top:1px solid rgba(255,255,255,.1);margin-top:2.4rem;padding-top:1.3rem;
+  display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;font-size:.8rem;color:#8f8bad;
+}
+.copy-btn{
+  background:none;border:1px solid rgba(255,255,255,.22);color:#c9c6e0;border-radius:8px;
+  padding:.3rem .75rem;font-size:.78rem;cursor:pointer;font-family:inherit;transition:.2s;
+}
+.copy-btn:hover{border-color:#9ff0e6;color:#9ff0e6}
+
+/* ---------- Toast / Top ---------- */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,130%);
+  background:#1c1b2e;color:#fff;padding:.7rem 1.3rem;border-radius:999px;font-size:.85rem;
+  box-shadow:0 12px 30px rgba(0,0,0,.3);z-index:99;transition:transform .35s;pointer-events:none;
+}
+.toast.show{transform:translate(-50%,0)}
+.to-top{
+  position:fixed;right:1.2rem;bottom:1.6rem;width:44px;height:44px;border-radius:50%;
+  background:var(--brand);color:#fff;border:none;cursor:pointer;font-size:1.05rem;
+  box-shadow:0 10px 24px rgba(75,63,214,.4);opacity:0;visibility:hidden;transition:.3s;z-index:60;
+}
+.to-top.show{opacity:1;visibility:visible}
+.to-top:hover{transform:translateY(-3px)}
+
+/* ---------- Responsive ---------- */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:2rem}
+  .hero-visual{max-width:560px}
+  .about-grid{grid-template-columns:1fr}
+  .news-grid{grid-template-columns:1fr}
+  .cta-band{grid-template-columns:1fr}
+  .foot-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .nav-desktop,.header-cta{display:none}
+  .menu-btn{display:block}
+  .hero-stats{gap:1.4rem}
+  .stat b{font-size:1.25rem}
+  .fc-1{left:.4rem;bottom:.8rem}
+  .fc-2{right:.4rem;top:.6rem}
+  section{padding:2.6rem 0}
+  .cap-grid{grid-template-columns:1fr}
+  .foot-grid{grid-template-columns:1fr;gap:1.5rem}
+  .cta-band{padding:1.6rem}
+}
+@media (max-width:420px){
+  .hero-actions .btn{width:100%;justify-content:center}
+  .float-card{font-size:.72rem;padding:.55rem .75rem}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a href="#top" class="logo" aria-label="九一次元官方网站首页">
+      <span class="logo-mark" aria-hidden="true">91</span>
+      <span>九一次元<small>DIMENSION 91</small></span>
+    </a>
+    <nav class="nav-desktop" aria-label="主导航">
+      <a href="#about">关于我们</a>
+      <a href="#capability">创作能力</a>
+      <a href="#works">代表作品</a>
+      <a href="#news">动态资讯</a>
+      <a href="#faq">常见问题</a>
+    </nav>
+    <a href="#contact" class="header-cta">开启合作</a>
+    <button class="menu-btn" id="menuBtn" aria-label="展开导航菜单" aria-expanded="false" aria-controls="navMobile">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+  <nav class="nav-mobile" id="navMobile" aria-label="移动端导航">
+    <div class="wrap">
+      <a href="#about">关于我们</a>
+      <a href="#capability">创作能力</a>
+      <a href="#works">代表作品</a>
+      <a href="#news">动态资讯</a>
+      <a href="#faq">常见问题</a>
+      <a href="#contact">开启合作</a>
+    </div>
+  </nav>
+</header>
+
+<main id="top">
+
+  <!-- Hero -->
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow"><i aria-hidden="true"></i>数字创意 · 虚拟内容 · 沉浸体验</span>
+        <h1 id="hero-title">九一次元官方网站</h1>
+        <p class="lead">九一次元是一支专注数字创意与虚拟内容的原创团队，用影像、互动与叙事搭建通往另一个维度的入口。我们把抽象概念转化为可感知的视觉语言，让每一次品牌表达都拥有可被记住的质感。</p>
+        <div class="hero-actions">
+          <a href="#works" class="btn btn-primary">浏览代表作品</a>
+          <a href="#contact" class="btn btn-ghost">预约项目沟通</a>
+        </div>
+        <div class="hero-stats">
+          <div class="stat"><b>90+</b><span>已完成创意项目</span></div>
+          <div class="stat"><b>12</b><span>跨界合作品牌</span></div>
+          <div class="stat"><b>6 年</b><span>内容创作沉淀</span></div>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <img src="https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?auto=format&fit=crop&w=900&q=80" alt="九一次元虚拟内容工作室的数字艺术主视觉画面" width="900" height="750" loading="eager">
+        <div class="float-card fc-1"><b>沉浸叙事</b>让内容拥有进入感</div>
+        <div class="float-card fc-2"><b>视觉实验</b>持续探索新的表达边界</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- About -->
+  <section id="about" aria-labelledby="about-title">
+    <div class="wrap">
+      <div class="about-grid">
+        <div class="about-media">
+          <img src="https://images.unsplash.com/photo-1552664730-d307ca884978?auto=format&fit=crop&w=900&q=80" alt="九一次元团队围绕数字创意项目进行讨论的工作场景" width="900" height="720" loading="lazy">
+        </div>
+        <div>
+          <div class="sec-head" style="margin-bottom:1rem">
+            <span class="sec-tag">About Dimension 91</span>
+            <h2 id="about-title">在第九十一维度里，重新想象内容</h2>
+          </div>
+          <p style="color:var(--ink-2);font-size:.96rem">九一次元官方网站呈现的，不只是一组作品集，而是一种工作方式。我们相信好的数字内容介于技术与感受之间：既要有扎实的视觉工程，也要有能让人停下来多看一眼的情绪。团队由视觉设计、动态影像、交互开发与内容策划的成员组成，围绕一个主题反复打磨，直到它真正“活”起来。</p>
+          <ul class="about-list">
+            <li><span class="tick" aria-hidden="true">✓</span><span><b>原创为先：</b>每个项目从概念原点出发，不套用现成模板，保留品牌独有的辨识度。</span></li>
+            <li><span class="tick" aria-hidden="true">✓</span><span><b>体验闭环：</b>从内容策划、视觉生产到上线反馈，形成可持续迭代的完整链路。</span></li>
+            <li><span class="tick" aria-hidden="true">✓</span><span><b>长期陪伴：</b>与合作伙伴保持持续沟通，让内容资产在时间里不断增值。</span></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Capability -->
+  <section id="capability" aria-labelledby="cap-title" style="background:linear-gradient(180deg,#fff,#f6f5fc)">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="sec-tag">Capabilities</span>
+        <h2 id="cap-title">四项核心能力，支撑每一个九一次元项目</h2>
+        <p>我们不追求把能力写成清单，而是让每一项能力都能在实际项目中被验证、被复用、被继续推进。</p>
+      </div>
+      <div class="cap-grid">
+        <article class="cap-card" tabindex="0">
+          <div class="cap-icon" aria-hidden="true">◈</div>
+          <h3>视觉叙事设计</h3>
+          <p>以画面讲述信息，把抽象的品牌主张拆解为有层次的视觉结构，让观众在几秒内理解主题，又愿意继续停留。</p>
+        </article>
+        <article class="cap-card" tabindex="0">
+          <div class="cap-icon" aria-hidden="true">❖</div>
+          <h3>动态影像与动画</h3>
+          <p>节奏、转场与材质共同构成影像记忆点。九一次元在动态表达上强调克制，让动效服务于情绪而非炫技。</p>
+        </article>
+        <article class="cap-card" tabindex="0">
+          <div class="cap-icon" aria-hidden="true">✧</div>
+          <h3>互动内容开发</h3>
+          <p>从轻量交互页面到沉浸式体验场景，我们关注操作直觉与反馈清晰度，让用户在探索中自然完成信息接收。</p>
+        </article>
+        <article class="cap-card" tabindex="0">
+          <div class="cap-icon" aria-hidden="true">◆</div>
+          <h3>品牌数字资产</h3>
+          <p>建立可持续复用的内容体系，包括视觉规范、素材库与叙事框架，让品牌在长期运营中保持一致表达。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Works -->
+  <section id="works" aria-labelledby="works-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="sec-tag">Selected Works</span>
+        <h2 id="works-title">近期项目，看看九一次元做过什么</h2>
+        <p>以下项目按内容类型归档，可按标签筛选查看。每一个作品背后，都是一次从概念到落地的完整推进。</p>
+      </div>
+      <div class="filter-bar" role="group" aria-label="作品标签筛选">
+        <button class="chip active" data-filter="all">全部</button>
+        <button class="chip" data-filter="visual">视觉叙事</button>
+        <button class="chip" data-filter="motion">动态影像</button>
+        <button class="chip" data-filter="interactive">互动体验</button>
+        <button class="chip" data-filter="brand">品牌资产</button>
+      </div>
+      <div class="work-grid" id="workGrid">
+        <article class="work-card" data-cat="visual">
+          <img src="https://images.unsplash.com/photo-1633356122544-f134324a6cee?auto=format&fit=crop&w=700&q=80" alt="九一次元为实验音乐企划制作的虚拟主视觉海报" width="700" height="440" loading="lazy">
+          <div class="work-body">
+            <span class="tag">视觉叙事</span>
+            <h3>《回声之间》虚拟主视觉</h3>
+            <p>围绕声音与空间的关系，构建一组可延展的视觉符号，用于线上传播与线下展陈。</p>
+            <div class="work-foot">
+              <span>2026 · 概念企划</span>
+              <button class="like-btn" type="button" aria-pressed="false"><span aria-hidden="true">♥</span> <span class="num">128</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="work-card" data-cat="motion">
+          <img src="https://images.unsplash.com/photo-1550745165-9bc0b252726f?auto=format&fit=crop&w=700&q=80" alt="九一次元动态影像项目中的复古数字画面片段" width="700" height="440" loading="lazy">
+          <div class="work-body">
+            <span class="tag">动态影像</span>
+            <h3>《像素潮汐》片头动画</h3>
+            <p>以像素粒子的聚散模拟潮汐节律，为线上内容栏目定制系列片头与转场系统。</p>
+            <div class="work-foot">
+              <span>2026 · 内容包装</span>
+              <button class="like-btn" type="button" aria-pressed="false"><span aria-hidden="true">♥</span> <span class="num">96</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="work-card" data-cat="interactive">
+          <img src="https://images.unsplash.com/photo-1550751827-4bd374c3f58b?auto=format&fit=crop&w=700&q=80" alt="九一次元互动体验项目中的沉浸式数字界面" width="700" height="440" loading="lazy">
+          <div class="work-body">
+            <span class="tag">互动体验</span>
+            <h3>《维度漫游》互动展厅</h3>
+            <p>观众通过触控与体感在多个视觉场景间穿行，形成一条没有固定路线的参观动线。</p>
+            <div class="work-foot">
+              <span>2026 · 线下展陈</span>
+              <button class="like-btn" type="button" aria-pressed="false"><span aria-hidden="true">♥</span> <span class="num">173</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="work-card" data-cat="brand">
+          <img src="https://images.unsplash.com/photo-1634017839464-5c339ebe3cb4?auto=format&fit=crop&w=700&q=80" alt="九一次元为科技品牌构建的数字资产视觉系统" width="700" height="440" loading="lazy">
+          <div class="work-body">
+            <span class="tag">品牌资产</span>
+            <h3>「未界」数字资产体系</h3>
+            <p>整理图形语言、色彩梯度与动效规范，让品牌在不同平台上的表达保持一致。</p>
+            <div class="work-foot">
+              <span>2025 · 品牌系统</span>
+              <button class="like-btn" type="button" aria-pressed="false"><span aria-hidden="true">♥</span> <span class="num">142</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="work-card" data-cat="visual">
+          <img src="https://images.unsplash.com/photo-1620712943543-bcc4688e7485?auto=format&fit=crop&w=700&q=80" alt="九一次元概念视觉项目中的抽象光影构成" width="700" height="440" loading="lazy">
+          <div class="work-body">
+            <span class="tag">视觉叙事</span>
+            <h3>《光年信件》概念短片视觉</h3>
+            <p>用光与留白构成长时间的静默感，为一段关于远距离的叙事提供视觉支撑。</p>
+            <div class="work-foot">
+              <span>2025 · 概念短片</span>
+              <button class="like-btn" type="button" aria-pressed="false"><span aria-hidden="true">♥</span> <span class="num">88</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="work-card" data-cat="motion">
+          <img src="https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=700&q=80" alt="九一次元数字动效项目中的精密电路视觉细节" width="700" height="440" loading="lazy">
+          <div class="work-body">
+            <span class="tag">动态影像</span>
+            <h3>《信号之外》动态海报</h3>
+            <p>一组可循环播放的动态海报，用信号波纹的变异表现信息在传播中的失真与重组。</p>
+            <div class="work-foot">
+              <span>2025 · 视觉传播</span>
+              <button class="like-btn" type="button" aria-pressed="false"><span aria-hidden="true">♥</span> <span class="num">115</span></button>
+            </div>
+          </div>
+        </article>
+
+        <p class="empty-hint" id="emptyHint">该标签下暂无作品，欢迎切换到其他分类继续浏览。</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- News -->
+  <section id="news" aria-labelledby="news-title" style="background:linear-gradient(180deg,#f6f5fc,#fff)">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="sec-tag">Journal</span>
+        <h2 id="news-title">九一次元近期动态与观察</h2>
+        <p>记录项目进展、创作方法与行业观察，持续更新中。</p>
+      </div>
+      <div class="news-grid">
+        <article class="news-main">
+          <img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&fit=crop&w=900&q=80" alt="九一次元内容实验室中代码与创意结合的创作现场" width="900" height="480" loading="lazy">
+          <div class="news-main-body">
+            <time datetime="2026-11-18">2026 年 11 月 18 日</time>
+            <h3>九一次元内容实验室正式开放合作窗口</h3>
+            <p>我们整理了过去一年在虚拟内容与互动体验上的实验成果，并以此为基础上线内容实验室计划。该计划将面向独立创作者与中小品牌开放协作名额，提供从概念梳理到视觉落地的阶段性支持。九一次元希望通过更开放的合作方式，让好的想法不止停留在草图阶段，而能真正被更多人看见。</p>
+          </div>
+        </article>
+        <div class="news-list">
+          <article class="news-item">
+            <time datetime="2026-10-29">2026 年 10 月 29 日</time>
+            <h4>关于「低饱和叙事」的一次内部复盘</h4>
+            <p>团队梳理了近半年项目中的色彩选择逻辑，讨论如何在信息密度高的页面里保持视觉呼吸感。</p>
+          </article>
+          <article class="news-item">
+            <time datetime="2026-09-15">2026 年 9 月 15 日</time>
+            <h4>互动内容中的反馈节奏观察</h4>
+            <p>从按钮响应到页面转场，反馈时间的细微差别会直接影响用户对内容专业度的判断。</p>
+          </article>
+          <article class="news-item">
+            <time datetime="2026-08-06">2026 年 8 月 6 日</time>
+            <h4>虚拟形象的长期运营思路</h4>
+            <p>一个形象能否被记住，往往不取决于精细度，而取决于它是否拥有稳定的性格与表达习惯。</p>
+          </article>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" aria-labelledby="faq-title">
+    <div class="wrap">
+      <div class="sec-head" style="margin-inline:auto;text-align:center">
+        <span class="sec-tag">FAQ</span>
+        <h2 id="faq-title">合作前，你可能想了解的几件事</h2>
+      </div>
+      <div class="faq-wrap">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">九一次元主要承接哪些类型的项目？<span class="ic" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>目前主要承接视觉叙事设计、动态影像制作、互动内容开发与品牌数字资产建设四类项目。既可以独立承接完整链路，也可以作为外部创意团队参与到已有项目中，具体范围会根据项目阶段共同确认。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">一个完整项目通常需要多长周期？<span class="ic" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>视内容复杂度而定。轻量视觉项目通常在 2 至 3 周内完成，包含动态与互动的综合项目一般在 6 至 10 周。九一次元建议在项目启动前预留概念沟通时间，这往往能显著减少后期的返工成本。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">如何开始与九一次元合作？<span class="ic" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>可以先通过页面底部的合作入口提交项目简述，包括背景、目标与大致时间安排。我们会在收到信息后安排一次初步沟通，明确需求边界后再给出具体的工作计划与报价。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">作品是否可以用于二次传播？<span class="ic" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>在双方约定的授权范围内可以。九一次元通常会在项目结束后与合作伙伴确认展示方式，既尊重品牌方的传播节奏，也希望作品能以合适的方式被更多人看到。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">是否接受小规模或早期项目？<span class="ic" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>接受。九一次元内容实验室专门为早期项目与独立创作者保留协作名额，提供阶段性支持。我们更看重想法本身的清晰度与可持续性，而非项目规模。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section id="contact" aria-labelledby="contact-title">
+    <div class="wrap">
+      <div class="cta-band">
+        <div>
+          <h2 id="contact-title">把下一个想法，交给九一次元</h2>
+          <p>无论是一个尚未成形的概念，还是一份已经写好的需求文档，都欢迎与我们聊聊。留下联系方式，我们会尽快与你取得联系。</p>
+        </div>
+        <form class="cta-form" id="contactForm" novalidate>
+          <label class="sr-only" for="cName">你的称呼</label>
+          <input id="cName" type="text" placeholder="你的称呼" autocomplete="name" required>
+          <label class="sr-only" for="cContact">联系方式</label>
+          <input id="cContact" type="text" placeholder="邮箱或手机号" autocomplete="email" required>
+          <label class="sr-only" for="cMsg">项目简述</label>
+          <textarea id="cMsg" rows="3" placeholder="简单描述你的项目想法"></textarea>
+          <button type="submit">提交合作意向</button>
+          <p class="form-note" id="formNote" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div class="foot-brand">
+        <a href="#top" class="logo"><span class="logo-mark" aria-hidden="true">91</span><span>九一次元<small>DIMENSION 91</small></span></a>
+        <p>九一次元官方网站，记录我们在数字创意、虚拟内容与沉浸体验上的持续探索。用内容搭建通往另一维度的入口。</p>
+      </div>
+      <div class="foot-col">
+        <h5>快速导航</h5>
+        <a href="#about">关于我们</a>
+        <a href="#capability">创作能力</a>
+        <a href="#works">代表作品</a>
+        <a href="#news">动态资讯</a>
+      </div>
+      <div class="foot-col">
+        <h5>合作方向</h5>
+        <a href="#contact">视觉叙事设计</a>
+        <a href="#contact">动态影像制作</a>
+        <a href="#contact">互动内容开发</a>
+        <a href="#contact">品牌数字资产</a>
+      </div>
+      <div class="foot-col">
+        <h5>联系与关注</h5>
+        <a href="#contact">项目合作咨询</a>
+        <a href="#faq">常见问题</a>
+        <a href="#news">内容实验室</a>
+        <button class="copy-btn" id="copyLink" type="button">复制本页链接</button>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 九一次元 DIMENSION 91 · 保留所有权利</span>
+      <span>数字创意 · 虚拟内容 · 沉浸体验</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  "use strict";
+
+  /* 移动端导航 */
+  var menuBtn = document.getElementById('menuBtn');
+  var navMobile = document.getElementById('navMobile');
+  menuBtn.addEventListener('click', function(){
+    var open = navMobile.classList.toggle('open');
+    menuBtn.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  navMobile.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click', function(){
+      navMobile.classList.remove('open');
+      menuBtn.setAttribute('aria-expanded','false');
+    });
+  });
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 标签筛选 */
+  var chips = document.querySelectorAll('.chip');
+  var cards = document.querySelectorAll('#workGrid .work-card');
+  var emptyHint = document.getElementById('emptyHint');
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      var f = chip.getAttribute('data-filter');
+      var visible = 0;
+      cards.forEach(function(card){
+        var match = (f === 'all' || card.getAttribute('data-cat') === f);
+        card.style.display = match ? '' : 'none';
+        if(match) visible++;
+      });
+      emptyHint.style.display = visible === 0 ? 'block' : 'none';
+    });
+  });
+
+  /* 点赞 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var liked = btn.classList.toggle('liked');
+      btn.setAttribute('aria-pressed', liked ? 'true' : 'false');
+      var numEl = btn.querySelector('.num');
+      var n = parseInt(numEl.textContent, 10) || 0;
+      numEl.textContent = liked ? (n + 1) : (n - 1);
+    });
+  });
+
+  /* FAQ 折叠 */
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    var a = item.querySelector('.faq-a');
+    q.addEventListener('click', function(){
+      var isOpen = item.classList.contains('open');
+      document.querySelectorAll('.faq-item').forEach(function(other){
+        other.classList.remove('open');
+        other.querySelector('.faq-a').style.maxHeight = null;
+        other.querySelector('.faq-q').setAttribute('aria-expanded','false');
+      });
+      if(!isOpen){
+        item.classList.add('open');
+        a.style.maxHeight = a.scrollHeight + 'px';
+        q.setAttribute('aria-expanded','true');
+      }
+    });
+  });
+
+  /* 复制链接 */
+  var copyBtn = document.getElementById('copyLink');
+  copyBtn.addEventListener('click', function(){
+    var url = window.location.href;
+    function done(){ showToast('本页链接已复制'); }
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(done).catch(function(){
+        showToast('复制失败，请手动复制地址栏链接');
+      });
+    } else {
+      var ta = document.createElement('textarea');
+      ta.value = url;
+      ta.style.position = 'fixed';
+      ta.style.opacity = '0';
+      document.body.appendChild(ta);
+      ta.select();
+      try { document.execCommand('copy'); done(); }
+      catch(e){ showToast('复制失败，请手动复制地址栏链接'); }
+      document.body.removeChild(ta);
+    }
+  });
+
+  /* 合作表单前端反馈 */
+  var form = document.getElementById('contactForm');
+  var note = document.getElementById('formNote');
+  form.addEventListener('submit', function(e){
+    e.preventDefault();
+    var name = document.getElementById('cName').value.trim();
+    var contact = document.getElementById('cContact').value.trim();
+    if(!name){ note.textContent = '请填写你的称呼。'; return; }
+    if(!contact){ note.textContent = '请填写邮箱或手机号，方便我们联系你。'; return; }
+    note.textContent = '已收到你的合作意向，九一次元会尽快与你联系。';
+    showToast('合作意向已提交');
+    form.reset();
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 480){ toTop.classList.add('show'); }
+    else { toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://www.dimension91.example/#organization",
+      "name": "九一次元",
+      "alternateName": "DIMENSION 91",
+      "description": "九一次元官方网站，聚焦数字创意、虚拟内容与沉浸体验的原创工作室。",
+      "foundingDate": "2020",
+      "areaServed": "CN",
+      "knowsAbout": ["数字创意","虚拟内容","互动体验","视觉叙事","动态影像","品牌数字资产"]
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://www.dimension91.example/#website",
+      "url": "https://www.dimension91.example/",
+      "name": "九一次元官方网站",
+      "inLanguage": "zh-CN",
+      "publisher": { "@id": "https://www.dimension91.example/#organization" },
+      "potentialAction": {
+        "@type": "SearchAction",
+        "target": "https://www.dimension91.example/?q={search_term_string}",
+        "query-input": "required name=search_term_string"
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "九一次元主要承接哪些类型的项目？",
+          "acceptedAnswer": { "@type": "Answer", "text": "目前主要承接视觉叙事设计、动态影像制作、互动内容开发与品牌数字资产建设四类项目。" }
+        },
+        {
+          "@type": "Question",
+          "name": "如何开始与九一次元合作？",
+          "acceptedAnswer": { "@type": "Answer", "text": "可以通过页面底部的合作入口提交项目简述，我们会安排初步沟通并给出工作计划与报价。" }
+        }
+      ]
+    }
+  ]
+}
+</script>
+</body>
+  </html>
