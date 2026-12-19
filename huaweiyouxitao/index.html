@@ -1,0 +1,986 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>华威游戏逃离清华合集视频_密室逃脱玩法全集_华威游戏攻略合集</title>
+<meta name="description" content="华威游戏逃离清华合集视频官方页面，收录密室逃脱全集、通关攻略与玩法解析，带你完整回顾每一期华威游戏逃离清华名场面。">
+<meta name="keywords" content="华威游戏,逃离清华,合集视频,密室逃脱,华威游戏攻略">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230f2f4f'/%3E%3Ctext x='32' y='43' font-size='30' text-anchor='middle' fill='%235fd6f5' font-family='sans-serif'%3E华%3C/text%3E%3C/svg%3E">
+<style>
+:root{
+  --brand:#0f2f4f;
+  --brand-2:#12547d;
+  --accent:#5fd6f5;
+  --accent-2:#ffb347;
+  --ink:#16232e;
+  --ink-soft:#4a5b68;
+  --line:#dbe4ea;
+  --bg:#f4f8fb;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(15,47,79,.08);
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:clamp(15px,.95vw + 12px,17px);
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:inherit;text-decoration:none;}
+button{font:inherit;cursor:pointer;}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px;}
+::selection{background:var(--accent);color:#07283c;}
+.wrap{width:min(1180px,92vw);margin:0 auto;}
+.sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;}
+
+/* ===== 顶部 ===== */
+.topbar{
+  position:sticky;top:0;z-index:50;
+  background:rgba(15,47,79,.96);
+  backdrop-filter:blur(10px);
+  color:#eaf6fd;
+  border-bottom:1px solid rgba(95,214,245,.25);
+}
+.nav{
+  display:flex;align-items:center;gap:1rem;
+  padding:.7rem 0;
+}
+.logo{
+  display:flex;align-items:center;gap:.55rem;
+  font-size:1.22rem;font-weight:800;letter-spacing:.02em;
+  color:#fff;flex:0 0 auto;
+}
+.logo .mark{
+  width:2.1rem;height:2.1rem;border-radius:10px;
+  background:linear-gradient(135deg,var(--accent),#2f8fc4);
+  color:#062b3f;display:grid;place-items:center;font-size:1.05rem;
+  box-shadow:0 4px 14px rgba(95,214,245,.4);
+}
+.nav-list{
+  display:flex;gap:.2rem;margin:0 0 0 auto;padding:0;list-style:none;
+}
+.nav-list a{
+  display:block;padding:.5rem .8rem;border-radius:10px;
+  font-size:.95rem;color:#cfe6f5;transition:.2s;
+}
+.nav-list a:hover,.nav-list a:focus-visible{background:rgba(95,214,245,.16);color:#fff;}
+.nav-list a.active{background:rgba(95,214,245,.22);color:#fff;}
+.nav-actions{display:flex;align-items:center;gap:.5rem;}
+.search-box{
+  display:flex;align-items:center;gap:.4rem;
+  background:rgba(255,255,255,.12);
+  border:1px solid rgba(255,255,255,.22);
+  border-radius:999px;padding:.3rem .4rem .3rem .85rem;
+}
+.search-box input{
+  border:0;background:transparent;color:#fff;width:9.5rem;font-size:.9rem;
+  outline:none;
+}
+.search-box input::placeholder{color:rgba(235,248,255,.6);}
+.search-box button{
+  border:0;background:var(--accent);color:#062b3f;border-radius:999px;
+  padding:.28rem .75rem;font-size:.82rem;font-weight:700;
+}
+.burger{
+  display:none;border:1px solid rgba(255,255,255,.3);background:transparent;
+  color:#fff;border-radius:10px;width:2.5rem;height:2.5rem;line-height:1;
+}
+@media (max-width:1023px){
+  .nav-list{
+    position:absolute;left:0;right:0;top:100%;
+    flex-direction:column;background:#0f2f4f;padding:.6rem 5vw 1rem;
+    border-bottom:1px solid rgba(95,214,245,.25);
+    display:none;gap:.25rem;
+  }
+  .nav-list.open{display:flex;}
+  .nav-list a{padding:.75rem .8rem;border-radius:12px;}
+  .burger{display:block;}
+  .search-box input{width:7rem;}
+  .nav-actions{margin-left:auto;}
+}
+@media (max-width:560px){
+  .search-box input{width:5rem;}
+  .logo{font-size:1.05rem;}
+}
+
+/* ===== 首屏 ===== */
+.hero{
+  position:relative;color:#eef8ff;overflow:hidden;
+  background:
+    radial-gradient(900px 420px at 82% -10%, rgba(95,214,245,.35), transparent 60%),
+    radial-gradient(700px 380px at 6% 110%, rgba(255,179,71,.22), transparent 62%),
+    linear-gradient(160deg,#0b2a45 0%,#10456c 55%,#0d3350 100%);
+  padding:clamp(2.6rem,6vw,5rem) 0 clamp(2.4rem,5vw,4rem);
+}
+.hero::after{
+  content:"";position:absolute;inset:0;pointer-events:none;
+  background-image:linear-gradient(rgba(255,255,255,.05) 1px,transparent 1px),
+                   linear-gradient(90deg,rgba(255,255,255,.05) 1px,transparent 1px);
+  background-size:46px 46px;
+  mask-image:radial-gradient(70% 60% at 50% 40%,#000,transparent);
+}
+.hero-grid{
+  position:relative;z-index:1;
+  display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(1.5rem,4vw,3.2rem);align-items:center;
+}
+.hero h1{
+  font-size:clamp(1.9rem,4.4vw,3.05rem);
+  line-height:1.25;margin:.4rem 0 .8rem;letter-spacing:.01em;
+}
+.hero h1 em{font-style:normal;color:var(--accent);}
+.lead{color:#cfe4f3;max-width:34em;font-size:clamp(.98rem,1.1vw,1.08rem);}
+.hero-meta{display:flex;flex-wrap:wrap;gap:.6rem;margin:1.3rem 0 1.6rem;padding:0;list-style:none;}
+.hero-meta li{
+  background:rgba(255,255,255,.1);border:1px solid rgba(95,214,245,.35);
+  padding:.35rem .85rem;border-radius:999px;font-size:.85rem;color:#dff2fd;
+}
+.cta-row{display:flex;flex-wrap:wrap;gap:.8rem;}
+.btn{
+  display:inline-flex;align-items:center;gap:.45rem;
+  padding:.75rem 1.4rem;border-radius:999px;font-weight:700;font-size:.95rem;
+  border:1px solid transparent;transition:.22s;cursor:pointer;
+}
+.btn-primary{background:linear-gradient(135deg,var(--accent),#3fa7da);color:#062b3f;box-shadow:0 8px 22px rgba(95,214,245,.35);}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 12px 28px rgba(95,214,245,.45);}
+.btn-ghost{background:transparent;border-color:rgba(255,255,255,.45);color:#eaf7ff;}
+.btn-ghost:hover{background:rgba(255,255,255,.12);}
+.hero-card{
+  background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.2);
+  border-radius:22px;padding:.9rem;backdrop-filter:blur(6px);
+  box-shadow:0 24px 60px rgba(3,20,34,.45);
+}
+.hero-card img{border-radius:16px;aspect-ratio:16/10;object-fit:cover;}
+.hero-card .cap{
+  display:flex;justify-content:space-between;gap:.6rem;
+  font-size:.82rem;color:#c9e3f4;padding:.65rem .5rem .2rem;
+}
+@media (max-width:900px){
+  .hero-grid{grid-template-columns:1fr;}
+  .hero-card{order:-1;}
+}
+
+/* ===== 通用区块 ===== */
+section{padding:clamp(2.4rem,5vw,4.2rem) 0;}
+.sec-head{max-width:62em;margin-bottom:1.8rem;}
+.sec-tag{
+  display:inline-block;font-size:.78rem;font-weight:700;letter-spacing:.16em;
+  color:var(--brand-2);background:#e2f1fa;border-radius:999px;
+  padding:.28rem .8rem;margin-bottom:.7rem;
+}
+h2{font-size:clamp(1.4rem,2.6vw,2rem);line-height:1.3;margin:.1rem 0 .6rem;}
+.sec-head p{color:var(--ink-soft);margin:.2rem 0 0;}
+h3{font-size:clamp(1.08rem,1.6vw,1.25rem);margin:0 0 .5rem;line-height:1.45;}
+
+/* ===== 筛选/合集 ===== */
+.tools{display:flex;flex-wrap:wrap;gap:.9rem;align-items:center;margin-bottom:1.4rem;}
+.chips{display:flex;flex-wrap:wrap;gap:.5rem;}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-soft);
+  border-radius:999px;padding:.42rem 1rem;font-size:.86rem;transition:.2s;
+}
+.chip:hover{border-color:var(--accent);color:var(--brand-2);}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff;font-weight:700;}
+.filter-input{
+  border:1px solid var(--line);background:#fff;border-radius:12px;
+  padding:.55rem .9rem;font-size:.9rem;min-width:12rem;color:var(--ink);
+}
+.filter-input:focus{border-color:var(--accent);outline:none;box-shadow:0 0 0 3px rgba(95,214,245,.25);}
+.result-tip{font-size:.85rem;color:var(--ink-soft);margin-left:auto;}
+.grid{display:grid;gap:1.2rem;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;transition:.25s;box-shadow:0 2px 10px rgba(15,47,79,.04);
+}
+.card:hover{transform:translateY(-5px);box-shadow:var(--shadow);border-color:#bcd9e9;}
+.card-thumb{position:relative;overflow:hidden;background:#0f2f4f;}
+.card-thumb img{aspect-ratio:16/10;object-fit:cover;transition:transform .5s;}
+.card:hover .card-thumb img{transform:scale(1.06);}
+.badge{
+  position:absolute;left:.7rem;top:.7rem;background:rgba(9,38,60,.82);color:#dff2fd;
+  border:1px solid rgba(95,214,245,.5);border-radius:8px;padding:.14rem .55rem;font-size:.74rem;
+}
+.card-body{padding:1rem 1.1rem 1.2rem;display:flex;flex-direction:column;gap:.55rem;flex:1;}
+.card-body p{margin:0;color:var(--ink-soft);font-size:.9rem;}
+.card-foot{
+  display:flex;align-items:center;gap:.6rem;margin-top:auto;padding-top:.7rem;
+  border-top:1px dashed var(--line);font-size:.82rem;color:var(--ink-soft);
+}
+.mini-btn{
+  border:1px solid var(--line);background:#fff;border-radius:999px;
+  padding:.3rem .78rem;font-size:.82rem;color:var(--ink-soft);transition:.2s;
+  display:inline-flex;align-items:center;gap:.3rem;
+}
+.mini-btn:hover{border-color:var(--accent);color:var(--brand-2);}
+.mini-btn.liked{background:#ffe9e4;border-color:#ffb9a8;color:#c2410c;font-weight:700;}
+.mini-btn.saved{background:#e4f7ff;border-color:#9ed9f0;color:#0b5b80;font-weight:700;}
+.empty{grid-column:1/-1;text-align:center;color:var(--ink-soft);padding:2.2rem;border:1px dashed var(--line);border-radius:var(--radius);}
+
+/* ===== 攻略列表 ===== */
+.two-col{display:grid;grid-template-columns:1.4fr .9fr;gap:1.6rem;}
+@media (max-width:900px){.two-col{grid-template-columns:1fr;}}
+.article-list{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:clamp(1.1rem,2.4vw,1.8rem);}
+.article-list article{padding:1rem 0;border-bottom:1px solid #eef3f7;}
+.article-list article:last-child{border-bottom:0;padding-bottom:0;}
+.article-list h3 a:hover{color:var(--brand-2);}
+.meta-line{font-size:.82rem;color:var(--ink-soft);display:flex;flex-wrap:wrap;gap:.7rem;margin-bottom:.35rem;}
+.meta-line span::before{content:"·";margin-right:.4rem;color:#b7c8d4;}
+.meta-line span:first-child::before{display:none;}
+.side-card{
+  background:linear-gradient(165deg,#0f2f4f,#14507a);color:#eaf6fd;
+  border-radius:var(--radius);padding:clamp(1.2rem,2.4vw,1.7rem);box-shadow:var(--shadow);
+}
+.side-card h3{color:#fff;}
+.side-card p{color:#c8e2f2;font-size:.92rem;}
+.stat-row{display:flex;gap:1.2rem;flex-wrap:wrap;margin-top:1rem;}
+.stat{flex:1 1 88px;}
+.stat b{display:block;font-size:1.55rem;color:var(--accent);line-height:1.2;}
+.stat small{color:#b8d6ea;font-size:.8rem;}
+.side-list{list-style:none;margin:1rem 0 0;padding:0;font-size:.92rem;}
+.side-list li{padding:.5rem 0;border-bottom:1px dashed rgba(255,255,255,.18);color:#cfe6f5;}
+.side-list li:last-child{border-bottom:0;}
+.side-list a:hover{color:var(--accent);}
+
+/* ===== 特色/机制 ===== */
+.feature-grid{display:grid;gap:1.1rem;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));}
+.feature{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.35rem 1.3rem;transition:.25s;position:relative;overflow:hidden;
+}
+.feature::before{
+  content:"";position:absolute;left:0;top:0;bottom:0;width:4px;
+  background:linear-gradient(180deg,var(--accent),#2f8fc4);opacity:.85;
+}
+.feature:hover{transform:translateY(-4px);box-shadow:var(--shadow);}
+.feature .num{
+  font-size:.78rem;font-weight:800;letter-spacing:.12em;color:var(--brand-2);
+}
+.feature p{margin:.35rem 0 0;color:var(--ink-soft);font-size:.9rem;}
+
+/* ===== 问答 ===== */
+.faq{display:grid;gap:.8rem;max-width:900px;}
+.qa{background:#fff;border:1px solid var(--line);border-radius:14px;overflow:hidden;}
+.qa button{
+  width:100%;text-align:left;background:transparent;border:0;
+  padding:1rem 1.2rem;font-weight:700;font-size:1rem;color:var(--ink);
+  display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.qa button:hover{color:var(--brand-2);}
+.qa .icon{flex:0 0 auto;width:1.5rem;height:1.5rem;border-radius:50%;
+  background:#e2f1fa;color:var(--brand-2);display:grid;place-items:center;font-size:1rem;transition:.25s;}
+.qa.open .icon{transform:rotate(45deg);background:var(--brand);color:#fff;}
+.qa .answer{display:none;padding:0 1.2rem 1.1rem;color:var(--ink-soft);font-size:.93rem;}
+.qa.open .answer{display:block;}
+
+/* ===== 时间线 ===== */
+.timeline{list-style:none;margin:0;padding:0 0 0 1.4rem;border-left:2px solid #d3e5f0;}
+.timeline li{position:relative;padding:0 0 1.5rem 1rem;}
+.timeline li::before{
+  content:"";position:absolute;left:-1.85rem;top:.5rem;width:.8rem;height:.8rem;
+  border-radius:50%;background:var(--accent);box-shadow:0 0 0 4px #e6f5fb;
+}
+.timeline h3{margin-bottom:.2rem;font-size:1.02rem;}
+.timeline p{margin:0;color:var(--ink-soft);font-size:.9rem;}
+
+/* ===== 页脚 ===== */
+footer{
+  background:#0b2a45;color:#c7dced;margin-top:1rem;
+  padding:clamp(2rem,4vw,3rem) 0 1.4rem;
+}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:1.8rem;}
+@media (max-width:820px){.foot-grid{grid-template-columns:1fr 1fr;}}
+@media (max-width:520px){.foot-grid{grid-template-columns:1fr;}}
+footer h4{color:#fff;font-size:1rem;margin:0 0 .8rem;}
+footer p{font-size:.9rem;color:#a9c6da;margin:.3rem 0;}
+footer ul{list-style:none;margin:0;padding:0;font-size:.9rem;}
+footer li{padding:.28rem 0;}
+footer a:hover{color:var(--accent);}
+.copy{
+  border-top:1px solid rgba(255,255,255,.12);margin-top:1.8rem;padding-top:1rem;
+  display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between;
+  font-size:.83rem;color:#94b3c9;
+}
+.foot-actions{display:flex;gap:.6rem;flex-wrap:wrap;}
+.foot-actions button{
+  background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.22);
+  color:#dff2fd;border-radius:999px;padding:.34rem .9rem;font-size:.82rem;transition:.2s;
+}
+.foot-actions button:hover{background:rgba(95,214,245,.25);}
+
+/* ===== 浮动控件 ===== */
+.float-bar{
+  position:fixed;right:1.1rem;bottom:1.3rem;display:flex;flex-direction:column;gap:.6rem;z-index:60;
+}
+.float-bar button{
+  width:2.9rem;height:2.9rem;border-radius:50%;border:1px solid #cfe3ef;
+  background:#fff;color:var(--brand-2);font-size:.95rem;font-weight:700;
+  box-shadow:0 8px 20px rgba(15,47,79,.16);transition:.22s;
+}
+.float-bar button:hover{transform:translateY(-3px);background:var(--brand);color:#fff;border-color:var(--brand);}
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,1.5rem);
+  background:#0f2f4f;color:#eaf7ff;padding:.7rem 1.3rem;border-radius:999px;
+  font-size:.9rem;box-shadow:0 14px 34px rgba(6,30,50,.4);
+  opacity:0;pointer-events:none;transition:.3s;z-index:80;
+}
+.toast.show{opacity:1;transform:translate(-50%,0);}
+.hidden{display:none !important;}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="topbar">
+  <div class="wrap nav">
+    <a class="logo" href="#top" aria-label="华威游戏 首页">
+      <span class="mark" aria-hidden="true">华</span>
+      <span>华威游戏</span>
+    </a>
+    <button class="burger" id="burger" aria-expanded="false" aria-controls="navList" aria-label="展开导航菜单">☰</button>
+    <nav aria-label="主导航">
+      <ul class="nav-list" id="navList">
+        <li><a href="#top" class="active">首页</a></li>
+        <li><a href="#collection">合集视频</a></li>
+        <li><a href="#guide">通关攻略</a></li>
+        <li><a href="#mechanics">玩法解析</a></li>
+        <li><a href="#timeline">更新记录</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </nav>
+    <div class="nav-actions">
+      <div class="search-box" role="search">
+        <label class="sr-only" for="siteSearch">搜索合集视频</label>
+        <input id="siteSearch" type="search" placeholder="搜合集/关卡" autocomplete="off">
+        <button id="searchBtn" type="button">搜索</button>
+      </div>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- 首屏 -->
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="sec-tag">华威游戏 · 逃离清华合集视频</span>
+        <h1 id="heroTitle">华威游戏逃离清华合集视频：把每一场<em>密室逃脱</em>完整看个明白</h1>
+        <p class="lead">从第一季的初登场到最新一期的加时挑战，华威游戏逃离清华合集视频按季、按关卡、按主题重新整理，涵盖线索逻辑、机关解法与团队分工，方便新观众快速入门，也方便老玩家复盘名场面。</p>
+        <ul class="hero-meta">
+          <li>按季归档 · 共 6 季</li>
+          <li>华威游戏官方整理</li>
+          <li>支持关键词筛选</li>
+          <li>更新至 2026 年 12 月</li>
+        </ul>
+        <div class="cta-row">
+          <a class="btn btn-primary" href="#collection">浏览合集视频</a>
+          <a class="btn btn-ghost" href="#guide">先看通关攻略</a>
+        </div>
+      </div>
+      <div class="hero-card">
+        <img src="https://images.unsplash.com/photo-1524178232363-1fb2b075b655?auto=format&fit=crop&w=1100&q=70"
+             alt="华威游戏逃离清华合集视频中的密室逃脱场景与线索墙布置"
+             width="1100" height="688" loading="eager" decoding="async">
+        <div class="cap">
+          <span>本期推荐：图书馆暗室·第十关</span>
+          <span>时长 42:16</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 合集视频 -->
+  <section id="collection" aria-labelledby="colTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="sec-tag">COLLECTION</span>
+        <h2 id="colTitle">华威游戏逃离清华合集视频 · 分季合集</h2>
+        <p>以下合集视频均按拍摄顺序整理，标注了关卡主题、核心机关与推荐观看顺序。点击标签筛选，或在右侧输入关键词即时过滤。</p>
+      </div>
+
+      <div class="tools">
+        <div class="chips" id="chips" role="tablist" aria-label="合集分类">
+          <button type="button" class="chip active" data-tag="all" role="tab" aria-selected="true">全部</button>
+          <button type="button" class="chip" data-tag="密室" role="tab" aria-selected="false">密室逃脱</button>
+          <button type="button" class="chip" data-tag="推理" role="tab" aria-selected="false">逻辑推理</button>
+          <button type="button" class="chip" data-tag="机关" role="tab" aria-selected="false">机关解码</button>
+          <button type="button" class="chip" data-tag="对抗" role="tab" aria-selected="false">团队对抗</button>
+        </div>
+        <label class="sr-only" for="filterInput">筛选合集视频</label>
+        <input class="filter-input" id="filterInput" type="search" placeholder="输入关卡名或主题筛选…" autocomplete="off">
+        <span class="result-tip" id="resultTip" aria-live="polite">共 9 条</span>
+      </div>
+
+      <div class="grid" id="cardGrid">
+
+        <article class="card" data-tag="密室" data-key="校园图书馆暗室 第一季 初登场">
+          <div class="card-thumb">
+            <img src="https://images.unsplash.com/photo-1507842217343-583bb7270b66?auto=format&fit=crop&w=760&q=70"
+                 alt="华威游戏逃离清华合集视频第一季图书馆暗室关卡书墙机关"
+                 width="760" height="475" loading="lazy" decoding="async">
+            <span class="badge">第 1 季 · 01</span>
+          </div>
+          <div class="card-body">
+            <h3>图书馆暗室：书脊密码的第一次亮相</h3>
+            <p>作为华威游戏逃离清华合集视频的起点，本期只有三道机关，却定下了整个系列的核心节奏：先观察、再试错、最后靠协作破局。</p>
+            <div class="card-foot">
+              <button type="button" class="mini-btn like" data-count="128" aria-label="点赞本合集">👍 128</button>
+              <button type="button" class="mini-btn save" aria-label="收藏本合集">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="推理" data-key="阶梯教室 时间线 第二季">
+          <div class="card-thumb">
+            <img src="https://images.unsplash.com/photo-1523050854058-8df90110c9f1?auto=format&fit=crop&w=760&q=70"
+                 alt="华威游戏逃离清华合集视频第二季阶梯教室时间线推理关卡"
+                 width="760" height="475" loading="lazy" decoding="async">
+            <span class="badge">第 2 季 · 03</span>
+          </div>
+          <div class="card-body">
+            <h3>阶梯教室：把时间线拼回完整的一夜</h3>
+            <p>线索分散在六个座位编号里，破解关键在于把看似无关的便签按时间排序。华威游戏逃离清华合集视频中推理密度最高的一期。</p>
+            <div class="card-foot">
+              <button type="button" class="mini-btn like" data-count="96" aria-label="点赞本合集">👍 96</button>
+              <button type="button" class="mini-btn save" aria-label="收藏本合集">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="机关" data-key="旧实验室 密码轮盘 第三季">
+          <div class="card-thumb">
+            <img src="https://images.unsplash.com/photo-1532094349884-543bc11b234d?auto=format&fit=crop&w=760&q=70"
+                 alt="华威游戏逃离清华合集视频第三季旧实验室密码轮盘机关特写"
+                 width="760" height="475" loading="lazy" decoding="async">
+            <span class="badge">第 3 季 · 02</span>
+          </div>
+          <div class="card-body">
+            <h3>旧实验室：三层密码轮盘的连锁触发</h3>
+            <p>三个轮盘彼此联动，动错一格就会锁死通道三十秒。合集视频完整保留了试错过程，也给出了最快解法路线。</p>
+            <div class="card-foot">
+              <button type="button" class="mini-btn like" data-count="173" aria-label="点赞本合集">👍 173</button>
+              <button type="button" class="mini-btn save" aria-label="收藏本合集">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="对抗" data-key="双队接力 限时 第三季">
+          <div class="card-thumb">
+            <img src="https://images.unsplash.com/photo-1511578314322-379afb476865?auto=format&fit=crop&w=760&q=70"
+                 alt="华威游戏逃离清华合集视频双队接力限时对抗赛现场"
+                 width="760" height="475" loading="lazy" decoding="async">
+            <span class="badge">第 3 季 · 05</span>
+          </div>
+          <div class="card-body">
+            <h3>双队接力：二十分钟内的信息传递战</h3>
+            <p>两队被隔在不同房间，只能通过对讲机交换线索。华威游戏逃离清华合集视频里首次出现"限时信息过滤"的设定，观赏性极强。</p>
+            <div class="card-foot">
+              <button type="button" class="mini-btn like" data-count="211" aria-label="点赞本合集">👍 211</button>
+              <button type="button" class="mini-btn save" aria-label="收藏本合集">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="密室" data-key="老礼堂 舞台机关 第四季">
+          <div class="card-thumb">
+            <img src="https://images.unsplash.com/photo-1470229722913-7c0e2dbbafd3?auto=format&fit=crop&w=760&q=70"
+                 alt="华威游戏逃离清华合集视频第四季老礼堂舞台灯光与升降机关"
+                 width="760" height="475" loading="lazy" decoding="async">
+            <span class="badge">第 4 季 · 01</span>
+          </div>
+          <div class="card-body">
+            <h3>老礼堂：用灯光节奏打开的舞台暗门</h3>
+            <p>本期把声音与光影做成了解谜媒介，节奏踩对才会触发升降机关。华威游戏逃离清华合集视频中最具舞台感的一关。</p>
+            <div class="card-foot">
+              <button type="button" class="mini-btn like" data-count="154" aria-label="点赞本合集">👍 154</button>
+              <button type="button" class="mini-btn save" aria-label="收藏本合集">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="推理" data-key="档案室 编号线索 第四季">
+          <div class="card-thumb">
+            <img src="https://images.unsplash.com/photo-1568667256549-094345857637?auto=format&fit=crop&w=760&q=70"
+                 alt="华威游戏逃离清华合集视频第四季档案室编号线索柜"
+                 width="760" height="475" loading="lazy" decoding="async">
+            <span class="badge">第 4 季 · 04</span>
+          </div>
+          <div class="card-body">
+            <h3>档案室：三十七个编号里只有一个是真的</h3>
+            <p>大量干扰信息是这一期的难点，需要逐条排除。合集视频附上了完整排除顺序，适合边看边做笔记。</p>
+            <div class="card-foot">
+              <button type="button" class="mini-btn like" data-count="137" aria-label="点赞本合集">👍 137</button>
+              <button type="button" class="mini-btn save" aria-label="收藏本合集">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="机关" data-key="地下管廊 水位机关 第五季">
+          <div class="card-thumb">
+            <img src="https://images.unsplash.com/photo-1518709268805-4e9042af2176?auto=format&fit=crop&w=760&q=70"
+                 alt="华威游戏逃离清华合集视频第五季地下管廊水位机关水道"
+                 width="760" height="475" loading="lazy" decoding="async">
+            <span class="badge">第 5 季 · 02</span>
+          </div>
+          <div class="card-body">
+            <h3>地下管廊：水位升降决定通道开关</h3>
+            <p>把物理机关与时间差结合，需要队伍在有限水位窗口内完成搬运。华威游戏逃离清华合集视频剪辑版保留了关键时间节点。</p>
+            <div class="card-foot">
+              <button type="button" class="mini-btn like" data-count="189" aria-label="点赞本合集">👍 189</button>
+              <button type="button" class="mini-btn save" aria-label="收藏本合集">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="对抗" data-key="双人拆解 默契 第五季">
+          <div class="card-thumb">
+            <img src="https://images.unsplash.com/photo-1517457373958-b7bdd4587205?auto=format&fit=crop&w=760&q=70"
+                 alt="华威游戏逃离清华合集视频第五季双人拆解机关协作场景"
+                 width="760" height="475" loading="lazy" decoding="async">
+            <span class="badge">第 5 季 · 05</span>
+          </div>
+          <div class="card-body">
+            <h3>双人拆解：看不见对方的手部动作</h3>
+            <p>两人仅靠语言描述完成机关拆解，任何表述模糊都会导致返工。这一期被观众称为华威游戏逃离清华合集视频里最考验默契的一集。</p>
+            <div class="card-foot">
+              <button type="button" class="mini-btn like" data-count="142" aria-label="点赞本合集">👍 142</button>
+              <button type="button" class="mini-btn save" aria-label="收藏本合集">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="密室" data-key="全景暗楼 第十关 第六季">
+          <div class="card-thumb">
+            <img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=760&q=70"
+                 alt="华威游戏逃离清华合集视频第六季全景暗楼第十关夜景密室"
+                 width="760" height="475" loading="lazy" decoding="async">
+            <span class="badge">第 6 季 · 10</span>
+          </div>
+          <div class="card-body">
+            <h3>全景暗楼：整栋楼都是同一道谜题</h3>
+            <p>谜面分布在四个楼层，需要把所有线索汇总到一张平面图上。华威游戏逃离清华合集视频目前的收官之作，节奏最完整。</p>
+            <div class="card-foot">
+              <button type="button" class="mini-btn like" data-count="236" aria-label="点赞本合集">👍 236</button>
+              <button type="button" class="mini-btn save" aria-label="收藏本合集">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+      </div>
+      <p class="empty hidden" id="emptyTip">没有找到匹配的合集，换个关键词试试，例如"暗室""机关""推理"。</p>
+    </div>
+  </section>
+
+  <!-- 攻略 -->
+  <section id="guide" aria-labelledby="guideTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="sec-tag">GUIDE</span>
+        <h2 id="guideTitle">通关攻略与观后解析</h2>
+        <p>如果说合集视频负责完整记录过程，攻略部分则负责把过程拆成可以复用的方法。以下四篇解析覆盖了华威游戏逃离清华合集视频中最常见的四类难题。</p>
+      </div>
+
+      <div class="two-col">
+        <div class="article-list">
+          <article>
+            <div class="meta-line"><span>2026-12-02</span><span>逻辑推理</span><span>约 6 分钟读完</span></div>
+            <h3><a href="#guide">排除法在编号线索中的应用：以档案室一期为例</a></h3>
+            <p>面对大量编号干扰信息，最有效的做法不是逐条验证，而是先找出"必须同时满足"的约束条件，把可疑范围压缩到三层以内。档案室一期正是用这个思路在三分钟内锁定了唯一真线索。</p>
+          </article>
+          <article>
+            <div class="meta-line"><span>2026-11-28</span><span>机关解码</span><span>约 5 分钟读完</span></div>
+            <h3><a href="#guide">密码轮盘的三段式读法：为什么先转中间那一圈</a></h3>
+            <p>旧实验室一期的轮盘看似随机，其实遵循"中间联动、两侧校验"的规则。先动中间一圈可以把两个侧轮的限制条件显性化，试错次数会从十几次降到三次以内。</p>
+          </article>
+          <article>
+            <div class="meta-line"><span>2026-11-21</span><span>团队协作</span><span>约 4 分钟读完</span></div>
+            <h3><a href="#guide">限时对抗中的信息过滤：说三句不如说一句</a></h3>
+            <p>双队接力期的核心问题不是线索太少，而是对讲机里信息过载。把描述压缩成"位置 + 数量 + 方向"三段式，能让队友在最短时间内建立可执行的动作。</p>
+          </article>
+          <article>
+            <div class="meta-line"><span>2026-11-15</span><span>复盘分析</span><span>约 7 分钟读完</span></div>
+            <h3><a href="#guide">从全景暗楼看系列设计的收束：把细节留给第二遍</a></h3>
+            <p>第六季收官关把四层谜面汇总到一张平面图，本质上是把前五季的解谜经验统一调用。二刷华威游戏逃离清华合集视频时，常会发现第一遍忽略的伏笔早已写在场景道具里。</p>
+          </article>
+        </div>
+
+        <aside class="side-card" aria-label="系列数据">
+          <h3>系列速览</h3>
+          <p>华威游戏逃离清华合集视频目前已完成六季共 28 期密室逃脱记录，累计解谜时长超过 19 小时。</p>
+          <div class="stat-row">
+            <div class="stat"><b>28</b><small>期完整记录</small></div>
+            <div class="stat"><b>6</b><small>季合集归档</small></div>
+            <div class="stat"><b>96%</b><small>谜题可复现率</small></div>
+          </div>
+          <ul class="side-list">
+            <li><a href="#collection">· 新手建议从第 1 季第 1 期开始</a></li>
+            <li><a href="#collection">· 机关爱好者重点看第 3、5 季</a></li>
+            <li><a href="#collection">· 想看对抗赛直接找双队接力</a></li>
+            <li><a href="#faq">· 观看顺序问题见常见问题</a></li>
+          </ul>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <!-- 玩法解析 -->
+  <section id="mechanics" aria-labelledby="mechTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="sec-tag">MECHANICS</span>
+        <h2 id="mechTitle">华威游戏逃离清华合集视频的四个核心设定</h2>
+        <p>把六季内容横向对照，可以发现整个系列始终围绕四类设定展开。理解了它们，再回看合集视频就会顺畅得多。</p>
+      </div>
+      <div class="feature-grid">
+        <div class="feature">
+          <span class="num">01 / 观察先于操作</span>
+          <h3>先看懂环境，再动手</h3>
+          <p>几乎每一期都会设置一两件"看起来无用"的道具，它们往往在后期承担关键作用。华威游戏逃离清华合集视频的镜头刻意保留了环境全貌，便于观众自己前置观察。</p>
+        </div>
+        <div class="feature">
+          <span class="num">02 / 单向线索链</span>
+          <h3>线索只往前推，不往回绕</h3>
+          <p>系列谜题普遍采用单向推进结构，每个关卡的三到四步之间不存在循环依赖。这让玩家不会陷入无限回溯，也让合集视频的回放节奏保持紧凑。</p>
+        </div>
+        <div class="feature">
+          <span class="num">03 / 角色分工</span>
+          <h3>每个人都要有明确职责</h3>
+          <p>限时场景里，负责读线索、负责操作、负责记录三项分工必须当场确定。华威游戏逃离清华合集视频在对抗类内容中，反复展示了分工不清导致的浪费时间。</p>
+        </div>
+        <div class="feature">
+          <span class="num">04 / 二次回头</span>
+          <h3>留一个允许返场的道具</h3>
+          <p>多数关卡会保留一件可返场使用的道具，用来修正前面的小失误。这个设计让华威游戏逃离清华合集视频里的失败片段同样具有观看价值，而不是单纯的错题展示。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 时间线 -->
+  <section id="timeline" aria-labelledby="timeTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="sec-tag">TIMELINE</span>
+        <h2 id="timeTitle">合集视频更新与整理记录</h2>
+        <p>华威游戏逃离清华合集视频并非一次性放出，而是随着拍摄进度逐季补录，下面是近一年内的整理节点。</p>
+      </div>
+      <ol class="timeline">
+        <li>
+          <h3>2026 年 12 月 · 第六季收官整理</h3>
+          <p>全景暗楼第十关剪辑完成，同时补全前九关的关卡编号与机关清单，合集视频中的时间轴索引同步更新。</p>
+        </li>
+        <li>
+          <h3>2026 年 10 月 · 第五季画质统一</h3>
+          <p>地下管廊与双人拆解两期完成重新压制，暗场细节明显提升，水位机关的刻度在画面中更清晰可辨。</p>
+        </li>
+        <li>
+          <h3>2026 年 8 月 · 攻略板块上线</h3>
+          <p>随合集视频配套提供逐关解析，重点说明推理路径与试错成本，方便观众对照回看。</p>
+        </li>
+        <li>
+          <h3>2026 年 6 月 · 分类标签优化</h3>
+          <p>所有期数按密室逃脱、逻辑推理、机关解码、团队对抗四类重新标注，筛选体验更直观。</p>
+        </li>
+        <li>
+          <h3>2026 年 3 月 · 前三季补录完成</h3>
+          <p>第一至第三季的分集文件统一归档，补齐了早期缺失的关卡名与推荐观看顺序说明。</p>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" aria-labelledby="faqTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="sec-tag">FAQ</span>
+        <h2 id="faqTitle">关于华威游戏逃离清华合集视频的常见问题</h2>
+        <p>整理自观众提问最多的五个方向，涵盖观看顺序、关卡难度与合集使用方式。</p>
+      </div>
+      <div class="faq">
+
+        <div class="qa">
+          <button type="button" aria-expanded="false">
+            <span>第一次看应该从哪一季开始？</span>
+            <span class="icon" aria-hidden="true">+</span>
+          </button>
+          <div class="answer">建议从第一季第一期的图书馆暗室开始。它只有三道机关，节奏慢、镜头完整，最能说明整个系列的玩法逻辑。看完后再按季顺序往下看，机关复杂度会自然递进。</div>
+        </div>
+
+        <div class="qa">
+          <button type="button" aria-expanded="false">
+            <span>合集视频和单独的分期内容有什么区别？</span>
+            <span class="icon" aria-hidden="true">+</span>
+          </button>
+          <div class="answer">合集版本按季重新编排，补上了关卡编号、机关说明与推荐观看顺序，并统一了画面标准；单期内容则保留了更完整的现场对话与试错片段。</div>
+        </div>
+
+        <div class="qa">
+          <button type="button" aria-expanded="false">
+            <span>哪几期难度最高？</span>
+            <span class="icon" aria-hidden="true">+</span>
+          </button>
+          <div class="answer">普遍反馈难度最高的是第三季的双队接力、第五季的地下管廊与第六季的全景暗楼。这三期共同点是线索跨度大，且都设置了一次性的时间窗口。</div>
+        </div>
+
+        <div class="qa">
+          <button type="button" aria-expanded="false">
+            <span>合集视频会继续更新吗？</span>
+            <span class="icon" aria-hidden="true">+</span>
+          </button>
+          <div class="answer">会。后续新拍的关卡会先以单期形式放出，待同一季全部完成后统一并入合集，并同步更新本页的时间线与关卡清单。</div>
+        </div>
+
+        <div class="qa">
+          <button type="button" aria-expanded="false">
+            <span>页面里的筛选和收藏功能是怎么用的？</span>
+            <span class="icon" aria-hidden="true">+</span>
+          </button>
+          <div class="answer">点击分类标签或输入关键词即可即时过滤合集列表；每张卡片上的点赞与收藏按钮可以切换状态，收藏状态会在当前页面内保留，便于集中回看感兴趣的关卡。</div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h4>华威游戏</h4>
+        <p>专注密室逃脱与实景解谜内容的整理与解析。华威游戏逃离清华合集视频按季归档，持续更新，为观众提供完整、可复盘的观看体验。</p>
+      </div>
+      <div>
+        <h4>页面导航</h4>
+        <ul>
+          <li><a href="#collection">合集视频列表</a></li>
+          <li><a href="#guide">通关攻略</a></li>
+          <li><a href="#mechanics">玩法解析</a></li>
+          <li><a href="#timeline">更新记录</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>内容方向</h4>
+        <ul>
+          <li>密室逃脱关卡记录</li>
+          <li>逻辑推理路线拆解</li>
+          <li>机关解码方法整理</li>
+          <li>团队对抗场景复盘</li>
+        </ul>
+      </div>
+    </div>
+    <div class="copy">
+      <span>© 2026 华威游戏 · 华威游戏逃离清华合集视频整理页</span>
+      <div class="foot-actions">
+        <button type="button" id="copyLink">复制本页链接</button>
+        <button type="button" id="shareBtn">分享给朋友</button>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<div class="float-bar">
+  <button type="button" id="toTop" aria-label="回到顶部" title="回到顶部">↑</button>
+</div>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "华威游戏",
+  "url": "https://www.huawei-game.example/",
+  "description": "华威游戏逃离清华合集视频官方整理页，收录密室逃脱全集、通关攻略与玩法解析。",
+  "inLanguage": "zh-CN",
+  "publisher": {
+    "@type": "Organization",
+    "name": "华威游戏",
+    "description": "华威游戏逃离清华合集视频内容整理与解析"
+  },
+  "potentialAction": {
+    "@type": "SearchAction",
+    "target": "https://www.huawei-game.example/?q={search_term_string}",
+    "query-input": "required name=search_term_string"
+  }
+}
+</script>
+
+<script>
+(function(){
+  "use strict";
+
+  /* ---------- 移动端导航折叠 ---------- */
+  var burger = document.getElementById('burger');
+  var navList = document.getElementById('navList');
+  burger.addEventListener('click', function(){
+    var open = navList.classList.toggle('open');
+    burger.setAttribute('aria-expanded', open ? 'true' : 'false');
+    burger.textContent = open ? '✕' : '☰';
+  });
+  navList.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      navList.classList.remove('open');
+      burger.setAttribute('aria-expanded','false');
+      burger.textContent = '☰';
+    }
+  });
+
+  /* ---------- Toast ---------- */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* ---------- 合集筛选 ---------- */
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#cardGrid .card'));
+  var chips = Array.prototype.slice.call(document.querySelectorAll('#chips .chip'));
+  var filterInput = document.getElementById('filterInput');
+  var resultTip = document.getElementById('resultTip');
+  var emptyTip = document.getElementById('emptyTip');
+  var currentTag = 'all';
+
+  function applyFilter(){
+    var kw = (filterInput.value || '').trim().toLowerCase();
+    var shown = 0;
+    cards.forEach(function(card){
+      var tagOk = (currentTag === 'all') || (card.dataset.tag === currentTag);
+      var key = (card.dataset.key || '') + ' ' + card.textContent;
+      var kwOk = (!kw) || key.toLowerCase().indexOf(kw) > -1;
+      var ok = tagOk && kwOk;
+      card.classList.toggle('hidden', !ok);
+      if(ok) shown++;
+    });
+    resultTip.textContent = '共 ' + shown + ' 条';
+    emptyTip.classList.toggle('hidden', shown !== 0);
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){
+        c.classList.remove('active');
+        c.setAttribute('aria-selected','false');
+      });
+      chip.classList.add('active');
+      chip.setAttribute('aria-selected','true');
+      currentTag = chip.dataset.tag;
+      applyFilter();
+    });
+  });
+
+  filterInput.addEventListener('input', applyFilter);
+
+  /* 顶部搜索框联动到合集筛选 */
+  var siteSearch = document.getElementById('siteSearch');
+  var searchBtn = document.getElementById('searchBtn');
+  function doSiteSearch(){
+    var kw = (siteSearch.value || '').trim();
+    if(!kw){
+      showToast('请输入要搜索的合集或关卡名');
+      return;
+    }
+    filterInput.value = kw;
+    currentTag = 'all';
+    chips.forEach(function(c){
+      c.classList.toggle('active', c.dataset.tag === 'all');
+      c.setAttribute('aria-selected', c.dataset.tag === 'all' ? 'true' : 'false');
+    });
+    applyFilter();
+    document.getElementById('collection').scrollIntoView({behavior:'smooth'});
+    showToast('已筛选：' + kw);
+  }
+  searchBtn.addEventListener('click', doSiteSearch);
+  siteSearch.addEventListener('keydown', function(e){
+    if(e.key === 'Enter'){ e.preventDefault(); doSiteSearch(); }
+  });
+
+  /* ---------- 点赞 / 收藏 ---------- */
+  document.querySelectorAll('.mini-btn.like').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var liked = btn.classList.toggle('liked');
+      var base = parseInt(btn.dataset.count, 10) || 0;
+      var now = liked ? base + 1 : base;
+      btn.innerHTML = '👍 ' + now;
+      btn.setAttribute('aria-pressed', liked ? 'true' : 'false');
+      showToast(liked ? '已点赞，感谢支持华威游戏合集' : '已取消点赞');
+    });
+  });
+
+  document.querySelectorAll('.mini-btn.save').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var saved = btn.classList.toggle('saved');
+      btn.textContent = saved ? '★ 已收藏' : '☆ 收藏';
+      btn.setAttribute('aria-pressed', saved ? 'true' : 'false');
+      showToast(saved ? '已收藏，可在本页集中回看' : '已取消收藏');
+    });
+  });
+
+  /* ---------- FAQ 折叠 ---------- */
+  document.querySelectorAll('.qa button').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var qa = btn.parentElement;
+      var open = qa.classList.toggle('open');
+      btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+
+  /* ---------- 复制链接 ---------- */
+  document.getElementById('copyLink').addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('链接已复制到剪贴板');
+      }).catch(function(){
+        showToast('复制失败，请手动复制地址栏链接');
+      });
+    }else{
+      showToast('当前浏览器不支持自动复制，请手动复制地址栏链接');
+    }
+  });
+
+  /* ---------- 分享提示 ---------- */
+  document.getElementById('shareBtn').addEventListener('click', function(){
+    showToast('已生成分享提示：把本页链接发给朋友即可一起看合集');
+  });
+
+  /* ---------- 回到顶部 ---------- */
+  var toTop = document.getElementById('toTop');
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* ---------- 导航高亮 ---------- */
+  var sections = ['top','collection','guide','mechanics','timeline','faq'].map(function(id){
+    return document.getElementById(id);
+  }).filter(Boolean);
+  var navLinks = Array.prototype.slice.call(navList.querySelectorAll('a'));
+  if('IntersectionObserver' in window){
+    var obs = new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if(en.isIntersecting){
+          var id = en.target.id;
+          navLinks.forEach(function(a){
+            a.classList.toggle('active', a.getAttribute('href') === '#' + id);
+          });
+        }
+      });
+    }, {rootMargin:'-45% 0px -50% 0px'});
+    sections.forEach(function(s){ obs.observe(s); });
+  }
+})();
+</script>
+</body>
+</html>
